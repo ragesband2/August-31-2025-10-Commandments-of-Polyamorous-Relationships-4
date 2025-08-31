@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments of Polyamorous Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 25px 20px;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: white;
+            font-size: 28px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .table-container {
+            padding: 20px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #4ecdc4;
+            color: white;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+            cursor: pointer;
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+
+        .commandment-text {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        /* Image container styles */
+        .image-container {
+            display: none;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 2s ease-in-out;
+        }
+
+        /* Animation classes */
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg); }
+            25% { filter: hue-rotate(90deg); }
+            50% { filter: hue-rotate(180deg); }
+            75% { filter: hue-rotate(270deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        @keyframes saturationPulse {
+            0%, 100% { filter: saturate(100%); }
+            50% { filter: saturate(200%); }
+        }
+
+        @keyframes glowEffect {
+            0%, 100% { box-shadow: 0 0 10px rgba(255, 215, 0, 0.5); }
+            50% { box-shadow: 0 0 25px rgba(255, 215, 0, 0.8), 0 0 35px rgba(255, 105, 180, 0.6); }
+        }
+
+        .animate-hue {
+            animation: hueShift 2s infinite;
+        }
+
+        .animate-saturation {
+            animation: saturationPulse 2s infinite;
+        }
+
+        .glow-image {
+            animation: glowEffect 2s infinite;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            th, td {
+                padding: 10px;
+            }
+            
+            .commandment-text {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>10 Commandments of Polyamorous Relationships</h1>
+        
+        <div class="table-container">
+            <table id="commandmentsTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Commandment</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-commandment="1">
+                        <td>1</td>
+                        <td class="commandment-text">Wag Makipagkantutan kayna ex monogamy.</td>
+                    </tr>
+                    <tr data-commandment="2">
+                        <td>2</td>
+                        <td class="commandment-text">Wag Gawing tanga ang kantutan para kayna ex bigamy kapag ex na iwan na yan.</td>
+                    </tr>
+                    <tr data-commandment="3">
+                        <td>3</td>
+                        <td class="commandment-text">Ang gusto nina third party iwan si ex para walang selos kasi akin ay akin.</td>
+                    </tr>
+                    <tr data-commandment="4">
+                        <td>4</td>
+                        <td class="commandment-text">Walang selosa kapag naiwan may natitirang putahe.</td>
+                    </tr>
+                    <tr data-commandment="5">
+                        <td>5</td>
+                        <td class="commandment-text">Ayoko sa babaeng taken na adultery iwan let go pass.</td>
+                    </tr>
+                    <tr data-commandment="6">
+                        <td>6</td>
+                        <td class="commandment-text">Hit natin age 30 para 100 karelasyon nayan.</td>
+                    </tr>
+                    <tr data-commandment="7">
+                        <td>7</td>
+                        <td class="commandment-text">age 40 1000 na mga karelasyon.</td>
+                    </tr>
+                    <tr data-commandment="8">
+                        <td>8</td>
+                        <td class="commandment-text">age 50 1 million jowa lahat imbitado sa concubinage party.</td>
+                    </tr>
+                    <tr data-commandment="9">
+                        <td>9</td>
+                        <td class="commandment-text">wag ka puro 1 is to 1 diretso impiyerno isang pag-ibig isang tanga</td>
+                    </tr>
+                    <tr data-commandment="10">
+                        <td>10</td>
+                        <td class="commandment-text">habambuhay mambabae ang goal ng move on is maraming isda lahat sila. sila din reciprocate ng love ang pagiging faithful ay lahat imbitado kung may maiwan sila tanga mahalaga ako nagstay sa party. kapag sila nangabit hanap ako trillion at libo libo para bagong taon bagong ex kalimot era kaya polygamy era na kami!!!.. para kapag nabisto hindi ka wasak utak purol 50/50 may mas better para kayna ex!!!!</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Image containers -->
+            <div id="imageContainer1" class="image-container">
+                <img src="https://picsum.photos/seed/ex-monogamy/400/300.jpg" alt="Ex Monogamy">
+            </div>
+            <div id="imageContainer2" class="image-container">
+                <img src="https://picsum.photos/seed/bigamy-ex/400/300.jpg" alt="Bigamy Ex">
+            </div>
+            <div id="imageContainer3" class="image-container">
+                <img src="https://picsum.photos/seed/third-party/400/300.jpg" alt="Third Party">
+            </div>
+            <div id="imageContainer4" class="image-container">
+                <img src="https://picsum.photos/seed/leftover-food/400/300.jpg" alt="Leftover Food">
+            </div>
+            <div id="imageContainer5" class="image-container">
+                <img src="https://picsum.photos/seed/adultery-pass/400/300.jpg" alt="Adultery Pass">
+            </div>
+            <div id="imageContainer6" class="image-container">
+                <img src="https://picsum.photos/seed/age-30/400/300.jpg" alt="Age 30">
+            </div>
+            <div id="imageContainer7" class="image-container">
+                <img src="https://picsum.photos/seed/age-40/400/300.jpg" alt="Age 40">
+            </div>
+            <div id="imageContainer8" class="image-container">
+                <img src="https://picsum.photos/seed/concubinage-party/400/300.jpg" alt="Concubinage Party">
+            </div>
+            <div id="imageContainer9" class="image-container">
+                <img src="https://picsum.photos/seed/polygamy-era/400/300.jpg" alt="Polygamy Era">
+            </div>
+            <div id="imageContainer10" class="image-container">
+                <img src="https://picsum.photos/seed/move-on-fish/400/300.jpg" alt="Move On Fish">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Speech synthesis setup
+        const speech = window.speechSynthesis;
+
+        function speakText(text) {
+            if (speech.speaking) {
+                speech.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9; // Slightly slower for better understanding
+            utterance.pitch = 1.1;
+            utterance.volume = 1;
+            
+            // Repeat speaking until stopped
+            const repeatSpeak = () => {
+                if (!speech.speaking) {
+                    speech.speak(utterance);
+                }
+                setTimeout(repeatSpeak, 2500); // Repeat every 2.5 seconds
+            };
+            
+            repeatSpeak();
+        }
+
+        // Add click event listeners to table rows
+        document.querySelectorAll('#commandmentsTable tbody tr').forEach(row => {
+            row.addEventListener('click', function() {
+                const commandmentNumber = this.getAttribute('data-commandment');
+                
+                // Hide all image containers first
+                document.querySelectorAll('.image-container').forEach(container => {
+                    container.style.display = 'none';
+                    container.querySelector('img').classList.remove('animate-hue', 'animate-saturation', 'glow-image');
+                });
+                
+                // Show the clicked commandment's image
+                const targetImage = document.getElementById(`imageContainer${commandmentNumber}`);
+                if (targetImage) {
+                    targetImage.style.display = 'block';
+                    
+                    // Apply animations after a short delay
+                    setTimeout(() => {
+                        const img = targetImage.querySelector('img');
+                        img.classList.add('animate-hue', 'animate-saturation', 'glow-image');
+                        
+                        // Get the commandment text
+                        const commandmentText = this.querySelector('.commandment-text').textContent;
+                        
+                        // Start speaking
+                        speakText(commandmentText);
+                    }, 100);
+                }
+            });
+        });
+
+        // Initialize with first commandment visible (optional)
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelector('#commandmentsTable tbody tr').click();
+        });
+    </script>
+</body>
+</html>
